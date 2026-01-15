@@ -14,7 +14,7 @@ End of Windows snags.
 
 Theta Linux:
 
-1) 1) No Fearless Labs startup video upon startup
+1) No Fearless Labs startup video upon startup
 
 2) No instruction vid secondary startup video upon startup
 
