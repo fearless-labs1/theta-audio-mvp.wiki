@@ -20,6 +20,8 @@ Theta Linux:
 
 3) No "LATEST PC" Theta logo image upon start up (is a PNG file)
 
+* Taskbar works perfectly in Linux - not a snag in Linux.
+
 End of Linux snags.
 
 Theta Android:
