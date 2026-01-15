@@ -1,6 +1,6 @@
-Theta Snags:
+Theta Snags -
 
-Theta Windows:
+**Theta Windows:**
 
 1) No Fearless Labs startup video upon startup
 
@@ -12,7 +12,7 @@ Theta Windows:
 
 End of Windows snags.
 
-Theta Linux:
+**Theta Linux:**
 
 1) No Fearless Labs startup video upon startup
 
@@ -24,15 +24,15 @@ Theta Linux:
 
 End of Linux snags.
 
-Theta Android:
+**Theta Android:**
 
-Is perfect. No snags to address.
+Is perfect. **No snags to address.**
 
 End of Android snags.
 
-Theta iOS:
+**Theta iOS:**
 
-Need to repair coding to ensure successful build in GitHub.
+Need to **repair coding** to ensure successful build in GitHub.
 
 Snags to be listed once able to test run and assess.
 
