@@ -6,7 +6,7 @@ Theta Snags -
 
 2) No instruction vid secondary startup video upon startup. Actual file is called: instruction_vid (it is a MP4 file)
 
-- **immediately upon app start - the above two videos are to be played back-to-back in sequence starting with intro_video, without the ability to skip.**
+- **immediately upon app start - the above two videos are to be played back-to-back in sequence starting with intro_video, without the ability to skip either.**
 
 3) No "LATEST PC" (is a PNG file) Theta logo image being displayed immediately after above two videos have finished playing and before **"Welcome to Theta"** popup. 
 
